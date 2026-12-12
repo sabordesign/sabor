@@ -1,0 +1,12 @@
+{
+  "name": "sabor",
+  "owner": { "name": "Sabor" },
+  "metadata": { "description": "Sabor: folders of references your AI can use as art direction." },
+  "plugins": [
+    {
+      "name": "sabor",
+      "source": "./plugin",
+      "description": "Give Claude your Sabor folders of references and have it design to the direction you name."
+    }
+  ]
+}

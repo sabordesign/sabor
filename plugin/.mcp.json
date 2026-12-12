@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sabor": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/dist/sabordesign-mcp.mjs"]
+    }
+  }
+}
