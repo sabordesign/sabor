@@ -408,6 +408,7 @@ async function ensureCacheDir(dir) {
 var IMAGE_EXTS, MAX_IMAGES, MAX_BYTES, VERSION, UserError, Refusal, NOTICE, configFile, CODE_MARKERS, OS_NOISE, fold, exists;
 var init_library = __esm({
   "src/library.js"() {
+    "use strict";
     IMAGE_EXTS = [".jpg", ".jpeg", ".png", ".webp", ".gif", ".avif"];
     MAX_IMAGES = 500;
     MAX_BYTES = 40 * 1024 * 1024;
@@ -7003,6 +7004,7 @@ function flatten(img, bg = [245, 245, 245]) {
 var import_omggif, ready, HARMLESS, QUIET;
 var init_codecs = __esm({
   "src/codecs.js"() {
+    "use strict";
     init_decode();
     init_encode();
     init_decode2();
@@ -7116,6 +7118,7 @@ async function folderPalette(dir, images, { limit = 60 } = {}) {
 var hex, lum;
 var init_palette = __esm({
   "src/palette.js"() {
+    "use strict";
     init_library();
     hex = (r, g, b) => "#" + [r, g, b].map((v) => Math.round(v).toString(16).padStart(2, "0")).join("");
     lum = ([r, g, b]) => 0.2126 * r + 0.7152 * g + 0.0722 * b;
@@ -7190,6 +7193,7 @@ async function singleImage(file, maxEdge = 1568) {
 var GLYPHS, PAGE_SIZE;
 var init_contact = __esm({
   "src/contact.js"() {
+    "use strict";
     init_codecs();
     GLYPHS = {
       // 5x7 digits
@@ -7295,6 +7299,7 @@ function usableFolders(records, limit = 3) {
 var KEY_PREFIX, PLANS, B64URL, fail, SHAPE;
 var init_verify = __esm({
   "../../licence/verify.js"() {
+    "use strict";
     KEY_PREFIX = "SB1";
     PLANS = ["full"];
     B64URL = /^[A-Za-z0-9_-]+$/;
@@ -7307,6 +7312,7 @@ var init_verify = __esm({
 var FREE_LIMITS, BUY_URL, PRICE_TEXT, METHOD_URL;
 var init_limits = __esm({
   "src/limits.js"() {
+    "use strict";
     FREE_LIMITS = { folders: 3, trialFolders: 1 };
     BUY_URL = "https://sabordesign.app/buy";
     PRICE_TEXT = "$29 once ($19 at launch)";
@@ -7395,6 +7401,7 @@ async function saveKey(key, { keys = PUBLIC_KEYS } = {}) {
 var PUBLIC_KEYS, KEY_FILE, hasAccess, HOW_TO_ADD;
 var init_licence = __esm({
   "src/licence.js"() {
+    "use strict";
     init_public_keys();
     init_verify();
     init_limits();
@@ -7617,6 +7624,7 @@ function packPrompt({ folderName, direction, palette, sheetName, shown, note }) 
 var HEADINGS, MAX_MD, today, HEX, ROLE_WORDS, WEIGHT_WORDS, weightWord;
 var init_direction = __esm({
   "src/direction.js"() {
+    "use strict";
     init_library();
     HEADINGS = ["Palette", "Typography", "Composition", "Imagery", "Tone", "Avoid", "Corrections"];
     MAX_MD = 100 * 1024;
@@ -7686,6 +7694,7 @@ function freeNote({ trial, asked, problem }) {
 var STAGES, STAGE_HELP, TIMEOUT_MS, MAX_TEXT, UNREACHABLE;
 var init_method = __esm({
   "src/method.js"() {
+    "use strict";
     init_limits();
     init_library();
     STAGES = ["study", "write", "apply", "check", "tools"];
@@ -7913,6 +7922,7 @@ async function doctor() {
 var UserError2;
 var init_ops = __esm({
   "src/ops.js"() {
+    "use strict";
     init_library();
     init_palette();
     init_contact();
@@ -30593,6 +30603,7 @@ async function runServer() {
 var text, json, jpeg, wrap, ro, wr, name;
 var init_server3 = __esm({
   "src/server.js"() {
+    "use strict";
     init_mcp();
     init_stdio2();
     init_zod();
