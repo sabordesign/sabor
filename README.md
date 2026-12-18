@@ -87,9 +87,10 @@ A licence adds Sabor's guidance: what your AI reads at each stage of the work (s
 
 Without a licence your AI still reads your folders, lists your directions and saves `DIRECTION.md`, and works from its own judgement. It is told that the guidance is part of the licence. The guidance is free for one folder, your oldest, so you can see what it does.
 
-Sabor checks your key on your computer, then sends it to Sabor's server with each request for guidance. To add it, run:
+Sabor checks your key on your computer, then sends it to Sabor's server with each request for guidance. If the Sabor extension is open in the browser where you pay, it unlocks by itself. Otherwise press Copy key on the page you reach after paying, then tell your AI "I copied my Sabor key": the connector saves it from your clipboard, so the key never goes into the chat. From a terminal:
 
 ```
+npx -y sabordesign-mcp licence --clipboard
 npx -y sabordesign-mcp licence "<your key>"
 ```
 
@@ -99,6 +100,6 @@ Or paste the key into the extension's Settings, which saves it where the connect
 
 - Sabor writes `DIRECTION.md`, `tokens.json`, a `.sabor/` cache folder, the `_pack/` folder and, if you save a licence key, one line in its own settings. It does not change or delete your images.
 - It reads only inside your Sabor folder, plus its own settings, and refuses a folder that links to somewhere outside.
-- Nothing leaves your computer except the request for Sabor's guidance. It carries the stage name (study, write, apply, check or tools) and your licence key, or the word `trial` on the free trial. It never carries an image, a folder name or any text from your directions. Your internet address reaches Sabor's server, as it reaches any website you visit, and the server keeps nothing from these requests. If the server cannot be reached, your AI is told, and everything except the guidance still works.
+- Nothing leaves your computer except the request for Sabor's guidance. It carries the stage name (study, write, apply, check or tools) and your licence key, or the word `trial` on the free trial. It never carries an image, a folder name or any text from your directions. Your internet address reaches Sabor's server, as it reaches any website you visit, and the server keeps nothing from these requests. If the server cannot be reached, your AI is told, and everything except the guidance still works. The clipboard is read only when you ask to add your key, and only the key is kept. Buy links name the kind of app they came from, such as `connector-claude`, so sales can be counted by source; they say nothing about you.
 - JPEG, PNG and WebP work. GIF uses its first frame. AVIF works for most files. If an image cannot be read, your AI is told which and carries on.
 - Settings live in `~/Library/Application Support/Sabor` on Mac, `%APPDATA%\Sabor` on Windows and `~/.config/sabor` on Linux.

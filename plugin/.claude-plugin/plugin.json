@@ -1,6 +1,6 @@
 {
   "name": "sabor",
-  "version": "0.1.0",
+  "version": "0.1.4",
   "description": "Use your own folders of references as art direction. Includes the Sabor skill and a local MCP server that reads your Sabor library.",
   "author": {
     "name": "Sabor",
